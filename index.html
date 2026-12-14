@@ -1,0 +1,88 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Information and Enrollment System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Student Information and Enrollment System</h1>
+
+  <div class="container">
+
+    <!-- LEFT SIDE: the form -->
+    <div class="box">
+      <h2>Enter Details</h2>
+
+      <h3>Student Information</h3>
+
+      <label for="studentId">Student ID</label>
+      <input type="text" id="studentId" placeholder="2026-001">
+      <p class="error" id="studentIdError"></p>
+
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName" placeholder="Kendrick Lucman">
+      <p class="error" id="fullNameError"></p>
+
+      <label for="course">Course</label>
+      <select id="course">
+        <option value="">Select a course</option>
+        <option value="BS Information Technology">BS Information Technology</option>
+        <option value="BS Computer Science">BS Computer Science</option>
+        <option value="BS Information Systems">BS Information Systems</option>
+      </select>
+      <p class="error" id="courseError"></p>
+
+      <label for="yearLevel">Year Level</label>
+      <select id="yearLevel">
+        <option value="">Select a year level</option>
+        <option value="First Year">First Year</option>
+        <option value="Second Year">Second Year</option>
+        <option value="Third Year">Third Year</option>
+        <option value="Fourth Year">Fourth Year</option>
+      </select>
+      <p class="error" id="yearLevelError"></p>
+
+      <h3>Enrollment Information</h3>
+
+      <label for="subjectName">Subject Name</label>
+      <input type="text" id="subjectName" placeholder="Introduction to Computing">
+      <p class="error" id="subjectNameError"></p>
+
+      <label for="enrollmentStatus">Enrollment Status</label>
+      <select id="enrollmentStatus">
+        <option value="">Select a status</option>
+        <option value="Enrolled">Enrolled</option>
+        <option value="Pending">Pending</option>
+      </select>
+      <p class="error" id="enrollmentStatusError"></p>
+
+      <button onclick="submitForm()">Submit</button>
+      <button class="gray" onclick="clearForm()">Clear</button>
+    </div>
+
+    <!-- RIGHT SIDE: the result -->
+    <div class="box">
+      <h2>Student Record</h2>
+
+      <p id="emptyMessage">No record yet. Fill in the form and click Submit.</p>
+
+      <div id="result" class="hidden">
+        <h3>Student Information</h3>
+        <p><b>Student ID:</b> <span id="showStudentId"></span></p>
+        <p><b>Full Name:</b> <span id="showFullName"></span></p>
+        <p><b>Course:</b> <span id="showCourse"></span></p>
+        <p><b>Year Level:</b> <span id="showYearLevel"></span></p>
+
+        <h3>Enrollment Information</h3>
+        <p><b>Subject Name:</b> <span id="showSubjectName"></span></p>
+        <p><b>Enrollment Status:</b> <span id="showEnrollmentStatus"></span></p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
